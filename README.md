@@ -1,6 +1,8 @@
-# Votação de apresentações
+# DecideAi: votação de apresentações
 
 Protótipo em ASP.NET Core para cadastrar apresentações, abrir uma votação, receber uma nota de 1 a 10 por dispositivo e exibir o ranking em tempo real.
+
+**Stack:** C#, ASP.NET Core (.NET 8), Server-Sent Events, Cloud Firestore (opcional), HTML/CSS/JavaScript, Docker.
 
 ## Executar
 
